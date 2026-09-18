@@ -1,0 +1,108 @@
+# — Understanding the Business Problem — 
+
+
+                                                                                            A problem from my domain or career of interest:
+                                                                                                  
+-	Drug prescription
+
+1.	Business problem
+In our world, there are a lot of issues that could go wrong with our health.
+Health problems ranging from the common types to even unique cases. Some that are similar but not the same. Others that are completely different from each other and sometimes it’s difficult to accurately diagnose the problem and instruct a patient on the correct medicine to use. 
+
+2.	Why is this problem important to the organization?
+Speed and accuracy are important. Being able to not only see list the symptoms as early on as possible but also knowing as soon as possible the drugs to prescribe to help the patient. There are several times when a patient would use a certain drug for a while only to report back to the doctor that it’s not doing much for them. It looks good for the organization when they can just bypass that time wasted trying out different medications.
+
+3.	Who is affected by this problem?
+Patients, customers. The people who get sick.
+
+
+# — Identifying the Data — 
+
+-	Data I wouldn't need
+Patient attributes and drug.
+
+-	Where could the data come from? 
+Patient health records, Inventory data, public data etc.
+
+-	How much historical data might be useful?
+A lot. The patient records collected over time serve as the template for solving this problem. The dataset I got from Kaggle worked with 200 records. The more data, the better the results we get.
+
+-	What would be the most important variables?
+The most important variables would be patient attributes except from sex. The notebook from Kaggle explains that Age, BP, cholesterol, Na and K had a significant correlation with the target field (Drug) while the sex variable does not show a relationship.
+
+-	What could be missing or inaccurate?
+Incomplete patient records. Like many healthcare organizations, there are bound to be some errors with inputting data.
+
+
+
+# — Identifying Features and Target — 
+
+
+1.	Information given to the model?
+Drugs
+Age
+Sex
+Cholesterol levels
+Blood pressure
+Na and K levels
+
+2.	What's the model determining?
+The model should determine for patients the accurate drug to take based on their attributes. 
+
+
+# — AL/ML Approach —
+
+1.	Supervised or unsupervised learning?
+I would use supervised learning. 
+
+2.	Why?
+Much like the notebook on Kaggle. Supervised learning would be best for solving this problem. Relating patient health records and their different attributes with a drug. Training the model using the datasets and allowing the model to learn and predict targets (drug). 
+
+3.	Classification or prediction?
+It involves classification
+
+4.	Why?
+It involves classification because we have the drugs in categories and have the model determine which is which depending on the patient’s attributes. From the Kaggle notebook, the drugs were classified into 5. Drug A, B, C, X, Y. Prediction has to do with estimating a future or unknown value which is not the problem I’m trying to solve.
+
+
+# — Data Quality and Business Impact — 
+
+1.	Three possible data-quality problems
+Missing information from patient history (record)
+Duplicate patient records
+Out-dated information
+
+2.	What could happen if the data is poor?
+When the data is poor, the model would be as well. The model uses whatever data we give it whether good or bad to determine which medication is most appropriate to prescribe. So, if the model is being fed inconsistent, outdated information or not enough information, there would be errors with accurate prescription determination. Which will lead to serious consequences for the organization if they end up wasting time and resources on the project.
+
+
+
+
+
+
+
+
+
+
+# — Complete AI Solution Summary
+
+Business problem
+A health organization wants to use patient’s attributes from patient records and their information in general to accurately determine what medication to prescribe.
+
+Data Needed
+Age, sex, bp, cholesterol, Na, K, drug/prescription
+
+AI/ML Approach – Type of Learning 
+Supervised learning because the organization has historical data with information on the patients which helps the model determination
+
+Model Output – Classification or Prediction
+The target/output are the drugs A, B, C, X, Y. Classification because the model choses one of the drug categories based on patient’s attribute.
+
+Business Benefit
+With the help of this model, there will be a lot of faster decision making.
+
+Potential Risk
+If not done properly done, it could lead to wasted time and resources. It could lead to patients getting the wrong medications due to the model not running properly. 
+
+Resource
+https://www.kaggle.com/code/zaralavii/drug-prescription-classification 
