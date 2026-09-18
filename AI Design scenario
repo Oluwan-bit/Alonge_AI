@@ -1,0 +1,33 @@
+# AI DESIGN SCENARIO
+
+What are the features?
+The inputs are age of patient, gender of patient, blood pressure (bp) of patient, cholesterol of patient, sodium (Na) level of patient experiment, potassium (K) level of patient experiment. 
+
+What is the label?
+The label is the type of drug prescribed. Drugs A, B, C, X, Y
+
+What would training data contain?
+The training data would contain examples from the past. This is where patient’s history records come in. So, the model is fed with data on patients’ characteristics i.e. their age, gender etc. And instances the doctors’ prescribed drugs to patients.
+
+Why should testing data be kept separate?
+The testing data should be kept separate to prevent the model from just memorizing data but instead learn the data. So, when the model is given data it is not familiar with, it can work its way to the correct answer. 
+
+What could be false positive?
+A false positive situation could be a situation where the model determines that the patient got the right drug prescribed to them from the doctor, but the doctor prescribed the wrong drug. 
+For example the model predicts Drug X for a patient, but the actual prescribed drug in the data is Drug C.
+
+What could be false negative?
+A false negative situation could be a situation where the model determines that the patient got the wrong drug prescribed to them from the doctor, but the doctor prescribed the right drug to the patient.
+The model predicts Drug C for a patient, but the actual prescribed drug is Drug X.
+
+Would precision or recall be more important?
+Precision is how often the model is correct when it says YES and Recall is how many YES the model found of all the YES cases. Dealing with patients and drug, I would say recall is more important because it reduces the number of cases where the model fails to identify the correct drug
+
+What types of poor-quality data could affect this model?
+Information like incorrect patients’ record history. For example, incorrect age or BP measurements and so on. Missing prescription history also and the likes.
+
+What could cause this model to overfit?
+Overfitting occurs when a model learns the training data too closely. The dataset I’m working with contains 200 records. The model could learn patterns specific to this dataset causing it to perform poorly on new data
+
+What would make you trust-or not trust-the model’s predictions?
+I would trust the model’s predictions if it consistently determines the accurate drug during the testing data phase but I would become skeptical if it performs poorly during the testing 
