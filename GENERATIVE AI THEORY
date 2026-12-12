@@ -1,0 +1,127 @@
+
+Understanding Generative AI 
+
+1.	Generative AI vs. Traditional AI
+Generative AI models can create new content like text, images, audio, video and so on. For example, having ChatGPT write a business proposal. While traditional AI is more about recognizing patterns and classifying information to make predictions or decisions. For example, Identifying and separating spam messages using an email spam filter.
+
+2.	Large Language Models
+Large language model is an AI model designed to work with language. For example, ChatGPT and Gemini developed by OpenAI and Google respectively.
+
+3.	Training and Inference
+Training is when a model learns patterns in language and other information. While inference is when the model uses what it has learned. For example, training an AI model on numerous pictures of different animals so it can distinguish between the various animals is an example of training. Inference would be showing the trained model a picture and asking what animal it is.
+
+4.	Tokens and Transformers
+Tokens are the small pieces of text that models process because a large language model does not process language the way we read a sentence. Several words can have different meanings depending on the context they’re used in. So, for AI models to generate a meaningful response, transformers use attention to determine the important tokens in a sentence to better understand context. 
+
+5.	AI Applications
+AI application is the complete system that people interact with. LLM could be just one component of an entire system. An AI application uses AI model to perform specific tasks for people. For example, ChatGPT is an AI application that uses Open AI’s GPT model to answer questions and assist users with different tasks.
+
+ Practical Generative AI Demonstration 
+-USING CHATGPT-
+
+1.	Activity: Writing
+-	Prompt 
+Write a professional email to a customer informing them that their gaming mouse and keyboard order has been delayed an extra week because of an accident. Let them know that we are sorry for the inconvenience and would make it up by adding a mouse pad to their order
+
+
+-	The AI -generated email 
+Dear Valued Customer,
+
+We sincerely apologize, but we regret to inform you that your gaming mouse and keyboard order has been delayed by an additional week due to an unforeseen accident.
+
+We understand that this delay may be frustrating, and we sincerely apologize for any inconvenience this may cause. We truly appreciate your patience and understanding.
+
+As a gesture of appreciation for your patience, we would like to include a complimentary mouse pad with your order at no additional cost.
+
+Thank you for your continued support. We are working to ensure your order arrives as soon as possible and look forward to getting your products to you.
+
+Best regards,
+
+Customer Support Team
+
+-	One improvement I would make and why
+I would give it more instructions and perhaps add more options to include in the email, so the customer has more questions on the situation. For example, issuing a refund. 
+
+
+2.	Activity: Summarization
+
+-	Prompt
+Summarize this passage in three bullet points - A clothing retailer received an increasing number of customer complaints about incorrect sizing and zipper quality. Customers appreciated the comfortable fabric and fast delivery. Some customers also reported that the product photographs did not accurately represent the actual clothing colors. Management wants to identify the most important issues before planning product improvements.
+
+-	Generated summary
+. Customers reported issues with incorrect sizing and poor zipper quality.
+
+. Positive feedback highlighted the comfortable fabric and fast delivery.
+
+. Customers noted that product photos did not accurately reflect the actual clothing colors, prompting management to prioritize improvements.
+
+-	Explanation of whether the summary accurately represents the original passage 
+The summary highlights each sentence as a point then combines the last two sentences together as one.
+
+3.	Activity: Brainstorming
+
+-	Prompt 
+Give 5 low-cost ideas with short explanations for each idea for reducing customer complaints about clothing sizes
+
+
+-	Five Ideas
+1. Provide a Detailed Size Chart: Include accurate measurements for each size so customers can choose the best fit.
+
+2. Add Customer Reviews: Allow customers to share feedback about whether clothing runs small, large, or true to size.
+
+3. Include Model Measurements: Display the model's height and the size they are wearing to help customers visualize the fit.
+
+4. Improve Product Descriptions: Clearly describe whether clothing has a slim, regular, or oversized fit.
+
+5. Offer Size Recommendations: Provide simple recommendations based on customers' height, weight, or body measurements to help them select the correct size.
+
+
+-	Best Idea
+Providing a detailed size chart.
+
+
+5.	Activity: Reasoning and Information Retrieval
+
+-	Prompt
+Explain why a retailer's sales might decline, identifying what additional evidence would be needed to determine the actual cause.
+-	Generated response 
+A retailer's sales might decline for several reasons, including increased competition, higher product prices, poor product quality, customer dissatisfaction, or changes in customer preferences. Seasonal changes or reduced advertising could also contribute to lower sales.
+
+However, additional evidence is needed to determine the actual cause. This could include customer feedback and complaints, competitor pricing, historical sales data, product return rates, customer purchasing trends, and advertising performance.
+
+By analyzing this information, the retailer can identify the main factors contributing to the decline rather than making assumptions and develop appropriate strategies to improve sales.
+Two possible explanations – Increased competition and customer dissatisfaction 
+
+One type of evidence that could support or reject each explanation – Customer feedback and complaints tells us how the customers feel about whatever sales are being made. Advertising performance can impact performance when competing with others.
+
+One reliable source you could use to verify an important factual claim – Yelp. Review platform specifically built for local businesses and restaurants.
+
+Evaluating AI Output — 10 Points
+
+-Using,: Activity: Data Analysis-
+ Question 1: Accuracy –
+The response and analysis were accurate. I confirmed by calculating it myself. 
+Question 2: Context and Relevance – 
+Yes, the AI understood the task and followed the instructions given. It answered every part accurately and presented it in a well-organized manner relating it to the problem asked of.
+Question 3: Limitations —
+None for the prompt given. 
+Question 4: Hallucinations and Verification —
+None. The output was accurate. I verified the calculation and conclusion. 
+Question 5: Human Judgment —
+I would verify the accuracy of the numbers it spat out. 
+
+
+How Generative AI Systems Work — 15 Points
+
+Question 1: Identify the System
+ChatGPT, developed by OpenAI. Free version -5.6 Luna. The main purpose of ChatGPT is to understand and assist users with various tasks in a human-like manner. 
+Question 2: Explain the Technology
+ChatGPT uses LLM is trained by learning patterns and human relationships. With enormous amount of information to learn from (training), it is able to understand language and generate meaningful responses (Inference). When we ask ChatGPT certain questions, it is able to respond back in a way that answers our specific question and not a similar question with the help of context. ChatGPT uses external tools like web searches and files, whatever it as access to give updated information. 
+Question 3:   System Diagram
+
+User’s prompt  Into ChatGPT  Inference  LLM  Human-like generated response  Verification  Used product
+
+Question 4: Model vs. Application
+Foundation model is a general-purpose model trained in broad data that can serve as the starting point for many different applications. LLM is designed to process and understand human language. AI application is the software that uses AI models  to provide the services we as users interact with. A good example is OpenAI’S ChatGPT models. 
+
+
